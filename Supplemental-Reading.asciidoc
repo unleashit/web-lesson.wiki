@@ -1,3 +1,7 @@
+Good general html and css tuts:
+
+The two w3schools tuts: http://www.w3schools.com/html/ and http://www.w3schools.com/css/.
+
 Here are a couple of links I recommend reading to help reinforce what we’ve been talking about. I’d make sure to read them if you can, over everything else. 
 
 http://css-tricks.com/the-css-box-model/
@@ -16,9 +20,10 @@ Common inline tags:
 
 a, img, span, br, strong or b (bold), em or i (italic)
 
+http://css-tricks.com/all-about-floats/
 
-Here’s that Sublime Text video again: http://www.youtube.com/watch?v=TZ-bgcJ6fQo
+Describes floats as well as some of the more illusive (nerve wracking?) yet important to be aware of points.
+
+Excellent video about using Sublime Text 2: http://www.youtube.com/watch?v=TZ-bgcJ6fQo
 
 The two w3schools tuts: http://www.w3schools.com/html/ and http://www.w3schools.com/css/.
-
-http://css-tricks.com/all-about-floats/ (I’m sending you this one early. Read this after everything else if you have time)

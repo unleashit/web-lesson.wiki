@@ -1,0 +1,24 @@
+Here are a couple of links I recommend reading to help reinforce what we’ve been talking about. I’d make sure to read them if you can, over everything else. 
+
+http://css-tricks.com/the-css-box-model/
+
+Explains the box model, and important html/css concept.
+
+www.impressivewebs.com/difference-block-inline-css/
+
+Understanding the difference between Html block tags vs. inline tags will be a big help. Block tags use the full CSS box model. In other words, it’s possible (with CSS) to assign width, height, margin and padding to block tags. Block tags cause a line break to the elements both above and below them. Inline tags do not cause a line break (except for the <BR> tag which is still considered inline). They also usually aren’t affected by width, height, margin or padding (with some exceptions).
+
+Common block tags:
+
+Header, Footer, Article, Section, Aside, Nav, Div, P, H1, H2, H3, H4, H5, H6, UL, OL, LI, blockquote
+
+Common inline tags:
+
+a, img, span, br, strong or b (bold), em or i (italic)
+
+
+Here’s that Sublime Text video again: http://www.youtube.com/watch?v=TZ-bgcJ6fQo
+
+The two w3schools tuts: http://www.w3schools.com/html/ and http://www.w3schools.com/css/.
+
+http://css-tricks.com/all-about-floats/ (I’m sending you this one early. Read this after everything else if you have time)

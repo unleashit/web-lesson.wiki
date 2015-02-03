@@ -32,4 +32,4 @@ Describes floats as well as some of the more illusive (nerve wracking?) yet impo
 
 Here's an excellent video about using Sublime Text 2: http://code.tutsplus.com/courses/perfect-workflow-in-sublime-text-2
 
-Here's a couple of nice articles to introduce you to git and github: http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1
+Here's a couple of nice articles to introduce you to git and github: http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1 and http://jahya.net/blog/?2013-05-git-vs-github

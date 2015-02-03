@@ -2,7 +2,7 @@ Good general html and css tuts:
 
 These two w3schools tuts: http://www.w3schools.com/html/ and http://www.w3schools.com/css/.
 
-Code Academy is very easily to follow and good for the basics: http://www.codecademy.com/en/tracks/web
+Code Academy is very easy to follow and good for the basics: http://www.codecademy.com/en/tracks/web
 
 
 Here are a couple of links I recommend reading to help reinforce what we’ve been talking about. I’d make sure to read them and keep in mind:

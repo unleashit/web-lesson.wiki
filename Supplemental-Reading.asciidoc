@@ -1,16 +1,20 @@
 Good general html and css tuts:
 
-The two w3schools tuts: http://www.w3schools.com/html/ and http://www.w3schools.com/css/.
+These two w3schools tuts: http://www.w3schools.com/html/ and http://www.w3schools.com/css/.
 
-Here are a couple of links I recommend reading to help reinforce what we’ve been talking about. I’d make sure to read them if you can, over everything else. 
+Code Academy is very easily to follow and good for the basics: http://www.codecademy.com/en/tracks/web
+
+
+Here are a couple of links I recommend reading to help reinforce what we’ve been talking about. I’d make sure to read them and keep in mind:
 
 http://css-tricks.com/the-css-box-model/
 
-Explains the box model, and important html/css concept.
+Explains the box model, an important html/css concept.
+
 
 www.impressivewebs.com/difference-block-inline-css/
 
-Understanding the difference between Html block tags vs. inline tags will be a big help. Block tags use the full CSS box model. In other words, it’s possible (with CSS) to assign width, height, margin and padding to block tags. Block tags cause a line break to the elements both above and below them. Inline tags do not cause a line break (except for the <BR> tag which is still considered inline). They also usually aren’t affected by width, height, margin or padding (with some exceptions).
+Explains the difference between Html block tags vs. inline tags will be a big help. Block tags use the full CSS box model. In other words, it’s possible (with CSS) to assign width, height, margin and padding to block tags. Block tags cause a line break to the elements both above and below them. Inline tags do not cause a line break (except for the <BR> tag which is still considered inline). They also usually aren’t affected by width, height, margin or padding (with some exceptions).
 
 Common block tags:
 
@@ -20,10 +24,12 @@ Common inline tags:
 
 a, img, span, br, strong or b (bold), em or i (italic)
 
+
 http://css-tricks.com/all-about-floats/
 
 Describes floats as well as some of the more illusive (nerve wracking?) yet important to be aware of points.
 
-Excellent video about using Sublime Text 2: http://www.youtube.com/watch?v=TZ-bgcJ6fQo
 
-The two w3schools tuts: http://www.w3schools.com/html/ and http://www.w3schools.com/css/.
+Here's an excellent video about using Sublime Text 2: http://code.tutsplus.com/courses/perfect-workflow-in-sublime-text-2
+
+Here's a couple of nice articles to introduce you to git and github: http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1
